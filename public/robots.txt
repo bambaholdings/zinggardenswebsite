@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://peaceful-selfies-488894.framer.app/sitemap.xml
+Sitemap: https://bombolulu.zinggarden.co.ke/sitemap.xml

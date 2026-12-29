@@ -28,7 +28,7 @@ const head: Head = {
     },
     {
       property: "og:url",
-      content: "https://peaceful-selfies-488894.framer.app/404",
+      content: "https://bombolulu.zinggarden.co.ke/404",
     },
     {
       property: "og:image",
@@ -59,7 +59,7 @@ const head: Head = {
   links: [
     {
       rel: "canonical",
-      href: "https://peaceful-selfies-488894.framer.app/404",
+      href: "https://bombolulu.zinggarden.co.ke/404",
     },
   ],
 };
