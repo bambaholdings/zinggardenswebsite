@@ -1,0 +1,90 @@
+.text-body-1-scope .text-body-1:not(.rich-text-wrapper),
+.text-body-1-scope .text-body-1.rich-text-wrapper p {
+  --df-font-family: "Hanken Grotesk", "Hanken Grotesk Placeholder", sans-serif;
+  --df-font-family-bold: "Hanken Grotesk", "Hanken Grotesk Placeholder", sans-serif;
+  --df-font-family-bold-italic: "Hanken Grotesk", "Hanken Grotesk Placeholder", sans-serif;
+  --df-font-family-italic: "Hanken Grotesk", "Hanken Grotesk Placeholder", sans-serif;
+  --df-font-open-type-features: normal;
+  --df-font-size: 17px;
+  --df-font-style: normal;
+  --df-font-style-bold: normal;
+  --df-font-style-bold-italic: italic;
+  --df-font-style-italic: italic;
+  --df-font-variation-axes: normal;
+  --df-font-weight: 300;
+  --df-font-weight-bold: 400;
+  --df-font-weight-bold-italic: 400;
+  --df-font-weight-italic: 300;
+  --df-letter-spacing: 0em;
+  --df-line-height: 1.6em;
+  --df-paragraph-spacing: 0px;
+  --df-text-alignment: start;
+  --df-text-color: var(--token-6a6056);
+  --df-text-decoration: none;
+  --df-text-stroke-color: initial;
+  --df-text-stroke-width: initial;
+  --df-text-transform: none;
+  --df-text-wrap: balance;
+}
+
+@media (max-width: 1199px) and (min-width: 810px) {
+  .text-body-1-scope .text-body-1:not(.rich-text-wrapper),
+  .text-body-1-scope .text-body-1.rich-text-wrapper p {
+    --df-font-family: "Hanken Grotesk", "Hanken Grotesk Placeholder", sans-serif;
+    --df-font-family-bold: "Hanken Grotesk", "Hanken Grotesk Placeholder", sans-serif;
+    --df-font-family-bold-italic: "Hanken Grotesk", "Hanken Grotesk Placeholder", sans-serif;
+    --df-font-family-italic: "Hanken Grotesk", "Hanken Grotesk Placeholder", sans-serif;
+    --df-font-open-type-features: normal;
+    --df-font-size: 17px;
+    --df-font-style: normal;
+    --df-font-style-bold: normal;
+    --df-font-style-bold-italic: italic;
+    --df-font-style-italic: italic;
+    --df-font-variation-axes: normal;
+    --df-font-weight: 300;
+    --df-font-weight-bold: 400;
+    --df-font-weight-bold-italic: 400;
+    --df-font-weight-italic: 300;
+    --df-letter-spacing: 0em;
+    --df-line-height: 1.6em;
+    --df-paragraph-spacing: 0px;
+    --df-text-alignment: start;
+    --df-text-color: var(--token-6a6056);
+    --df-text-decoration: none;
+    --df-text-stroke-color: initial;
+    --df-text-stroke-width: initial;
+    --df-text-transform: none;
+    --df-text-wrap: balance;
+  }
+}
+
+@media (max-width: 809px) and (min-width: 0px) {
+  .text-body-1-scope .text-body-1:not(.rich-text-wrapper),
+  .text-body-1-scope .text-body-1.rich-text-wrapper p {
+    --df-font-family: "Hanken Grotesk", "Hanken Grotesk Placeholder", sans-serif;
+    --df-font-family-bold: "Hanken Grotesk", "Hanken Grotesk Placeholder", sans-serif;
+    --df-font-family-bold-italic: "Hanken Grotesk", "Hanken Grotesk Placeholder", sans-serif;
+    --df-font-family-italic: "Hanken Grotesk", "Hanken Grotesk Placeholder", sans-serif;
+    --df-font-open-type-features: normal;
+    --df-font-size: 16px;
+    --df-font-style: normal;
+    --df-font-style-bold: normal;
+    --df-font-style-bold-italic: italic;
+    --df-font-style-italic: italic;
+    --df-font-variation-axes: normal;
+    --df-font-weight: 300;
+    --df-font-weight-bold: 400;
+    --df-font-weight-bold-italic: 400;
+    --df-font-weight-italic: 300;
+    --df-letter-spacing: 0em;
+    --df-line-height: 1.6em;
+    --df-paragraph-spacing: 0px;
+    --df-text-alignment: start;
+    --df-text-color: var(--token-6a6056);
+    --df-text-decoration: none;
+    --df-text-stroke-color: initial;
+    --df-text-stroke-width: initial;
+    --df-text-transform: none;
+    --df-text-wrap: balance;
+  }
+}

@@ -1,0 +1,15 @@
+@font-face {
+  font-family: "Gambetta Variable";
+  src: url("https://framerusercontent.com/third-party-assets/fontshare/wf/KF6223JOZFTD7NR7IMVECSOT3R43BE2B/TQPO7YGAI6O7DJGTUUZNDSZCZ45HM7AA/5ZRASRUCHEY46ZB6T6A2OKXSW5JB4C5M.woff2");
+  font-display: swap;
+  font-style: normal;
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: "Gambetta Variable";
+  src: url("https://framerusercontent.com/third-party-assets/fontshare/wf/PMNFESIVGZWELXBWOE4KEOW2HBZUTWQK/IPHBCP7PJIACKJKIVZ6R55WWL3JC7SGF/ZMIMUE36RZIMFJ34AVWZRQQEWM54OFWG.woff2");
+  font-display: swap;
+  font-style: italic;
+  font-weight: 400;
+}

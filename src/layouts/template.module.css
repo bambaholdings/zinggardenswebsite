@@ -1,0 +1,81 @@
+.layout.root {
+  align-content: center;
+  align-items: center;
+  background-color: var(--token-f5f2ee);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  gap: 0px;
+  height: min-content;
+  justify-content: flex-start;
+  overflow: var(--overflow-clip-fallback, clip);
+  padding: 0px;
+  position: relative;
+  width: 100%;
+}
+
+.layout .frame {
+  background: transparent;
+  flex-grow: 1;
+  height: 0px;
+  margin: 0px;
+  margin-bottom: -0px;
+  position: relative;
+  width: 0px;
+}
+
+.layout .footerGround {
+  flex: none;
+  height: auto;
+  order: 1001;
+  position: relative;
+  width: 100%;
+}
+
+.layout .header {
+  flex: none;
+  height: auto;
+  left: 0px;
+  order: 1002;
+  position: var(--df-canvas-fixed-position, fixed);
+  right: 0px;
+  top: 0px;
+  z-index: 10;
+}
+
+.layout .lenis {
+  flex: none;
+  height: auto;
+  order: 1003;
+  position: relative;
+  width: auto;
+}
+
+.layout .menuHolder {
+  flex: none;
+  height: 1px;
+  left: 0px;
+  order: 1004;
+  overflow: var(--overflow-clip-fallback, clip);
+  pointer-events: none;
+  position: absolute;
+  right: 0px;
+  top: 0px;
+  z-index: 20;
+}
+
+.layout .menu {
+  flex: none;
+  height: 100%;
+  left: calc(0% - 100% / 2);
+  pointer-events: none;
+  position: absolute;
+  top: calc(0% - 100% / 2);
+  width: 100%;
+  z-index: 20;
+}
+
+/* cssmodules-pure-ignore */
+[data-layout-template="true"] > :global(#overlay) {
+  margin-bottom: -0px;
+}

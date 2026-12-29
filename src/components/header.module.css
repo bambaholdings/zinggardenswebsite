@@ -1,0 +1,189 @@
+.header.root {
+  align-content: center;
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  gap: 0px;
+  height: min-content;
+  justify-content: flex-start;
+  padding: 0px;
+  position: relative;
+  width: 1200px;
+}
+
+.header .row {
+  align-content: center;
+  align-items: center;
+  display: flex;
+  flex: none;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  gap: 24px;
+  height: 104px;
+  justify-content: flex-start;
+  padding: 0px 60px 0px 60px;
+  position: relative;
+  width: 100%;
+}
+
+.header .left {
+  align-content: center;
+  align-items: center;
+  display: flex;
+  flex: 1 0 0px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  gap: 0px;
+  height: min-content;
+  justify-content: flex-start;
+  padding: 0px;
+  position: relative;
+  width: 1px;
+}
+
+.header .actions {
+  align-content: center;
+  align-items: center;
+  display: flex;
+  flex: none;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  gap: 0px;
+  height: 46px;
+  justify-content: flex-start;
+  padding: 0px 22px 0px 0px;
+  position: relative;
+  width: min-content;
+}
+
+.header .outline {
+  flex: none;
+  height: 100%;
+  left: 0px;
+  pointer-events: none;
+  position: absolute;
+  top: 0px;
+  width: 100%;
+  --border-bottom-width: 0px;
+  --border-color: var(--token-fbf5ec);
+  --border-left-width: 0px;
+  --border-right-width: 0px;
+  --border-style: solid;
+  --border-top-width: 0px;
+}
+
+.header .menuTrigger {
+  align-content: center;
+  align-items: center;
+  cursor: pointer;
+  display: flex;
+  flex: none;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  gap: 12px;
+  height: 100%;
+  justify-content: flex-start;
+  padding: 0px 20px 0px 20px;
+  position: relative;
+  width: min-content;
+  will-change: var(--df-will-change-effect-override, transform);
+}
+
+.header .menuMark {
+  flex: none;
+  height: 7px;
+  position: relative;
+  width: 16px;
+  --border-bottom-width: 1.3px;
+  --border-color: var(--token-fbf5ec);
+  --border-left-width: 0px;
+  --border-right-width: 0px;
+  --border-style: solid;
+  --border-top-width: 1.3px;
+}
+
+.header .logo {
+  flex: none;
+  height: 54px;
+  position: relative;
+  width: 145px;
+}
+
+.header .right {
+  align-content: center;
+  align-items: center;
+  display: flex;
+  flex: 1 0 0px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  gap: 32px;
+  height: min-content;
+  justify-content: flex-end;
+  padding: 0px;
+  position: relative;
+  width: 1px;
+}
+
+.header .bookRoomButton,
+.header .bookTableButton {
+  flex: none;
+  height: auto;
+  position: relative;
+  width: auto;
+}
+
+.header.tablet.root {
+  width: 810px;
+}
+
+.header.tablet .row {
+  height: 92px;
+  padding: 0px 40px 0px 40px;
+}
+
+.header.tablet .right {
+  gap: 28px;
+}
+
+.header.phone.root {
+  width: 390px;
+}
+
+.header.phone .row {
+  gap: 12px;
+  height: 76px;
+  padding: 0px 20px 0px 20px;
+}
+
+.header.phone .actions {
+  gap: 14px;
+  height: 42px;
+  padding: 0px;
+}
+
+.header.phone .menuTrigger {
+  padding: 0px 16px 0px 16px;
+}
+
+.header.phone .logo {
+  height: 41px;
+  width: 111px;
+}
+
+.header[data-border="true"]::after,
+.header [data-border="true"]::after {
+  content: "";
+  border-width: var(--border-top-width, 0) var(--border-right-width, 0) var(--border-bottom-width, 0) var(--border-left-width, 0);
+  border-color: var(--border-color, none);
+  border-style: var(--border-style, none);
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  box-sizing: border-box;
+  left: 0;
+  top: 0;
+  border-radius: inherit;
+  corner-shape: inherit;
+  pointer-events: none;
+}

@@ -1,0 +1,20 @@
+.daysFrame.root {
+  align-content: center;
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  gap: 0px;
+  height: min-content;
+  justify-content: flex-start;
+  padding: 0px;
+  position: relative;
+  width: 1200px;
+}
+
+.daysFrame .frameStage {
+  flex: none;
+  height: auto;
+  position: relative;
+  width: 100%;
+}

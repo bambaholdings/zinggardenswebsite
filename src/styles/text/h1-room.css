@@ -1,0 +1,87 @@
+.text-h1-room-scope .text-h1-room:not(.rich-text-wrapper),
+.text-h1-room-scope .text-h1-room.rich-text-wrapper h1 {
+  --df-font-family: "Newsreader", "Newsreader Placeholder", serif;
+  --df-font-family-bold: "Inter", "Inter Placeholder", sans-serif;
+  --df-font-family-bold-italic: "Inter", "Inter Placeholder", sans-serif;
+  --df-font-family-italic: "Inter", "Inter Placeholder", sans-serif;
+  --df-font-open-type-features: 'blwf' on, 'cv03' on, 'cv04' on, 'cv09' on, 'cv11' on;
+  --df-font-size: 150px;
+  --df-font-style: normal;
+  --df-font-style-bold: normal;
+  --df-font-style-bold-italic: italic;
+  --df-font-style-italic: italic;
+  --df-font-variation-axes: normal;
+  --df-font-weight: 300;
+  --df-font-weight-bold: 700;
+  --df-font-weight-bold-italic: 700;
+  --df-font-weight-italic: 400;
+  --df-letter-spacing: -0.022em;
+  --df-line-height: 0.9em;
+  --df-paragraph-spacing: 0px;
+  --df-text-alignment: start;
+  --df-text-color: var(--token-1c1713-alt);
+  --df-text-decoration: none;
+  --df-text-stroke-color: initial;
+  --df-text-stroke-width: initial;
+  --df-text-transform: none;
+}
+
+@media (max-width: 1199px) and (min-width: 810px) {
+  .text-h1-room-scope .text-h1-room:not(.rich-text-wrapper),
+  .text-h1-room-scope .text-h1-room.rich-text-wrapper h1 {
+    --df-font-family: "Newsreader", "Newsreader Placeholder", serif;
+    --df-font-family-bold: "Inter", "Inter Placeholder", sans-serif;
+    --df-font-family-bold-italic: "Inter", "Inter Placeholder", sans-serif;
+    --df-font-family-italic: "Inter", "Inter Placeholder", sans-serif;
+    --df-font-open-type-features: 'blwf' on, 'cv03' on, 'cv04' on, 'cv09' on, 'cv11' on;
+    --df-font-size: 100px;
+    --df-font-style: normal;
+    --df-font-style-bold: normal;
+    --df-font-style-bold-italic: italic;
+    --df-font-style-italic: italic;
+    --df-font-variation-axes: normal;
+    --df-font-weight: 300;
+    --df-font-weight-bold: 700;
+    --df-font-weight-bold-italic: 700;
+    --df-font-weight-italic: 400;
+    --df-letter-spacing: -0.022em;
+    --df-line-height: 0.9em;
+    --df-paragraph-spacing: 0px;
+    --df-text-alignment: start;
+    --df-text-color: var(--token-1c1713-alt);
+    --df-text-decoration: none;
+    --df-text-stroke-color: initial;
+    --df-text-stroke-width: initial;
+    --df-text-transform: none;
+  }
+}
+
+@media (max-width: 809px) and (min-width: 0px) {
+  .text-h1-room-scope .text-h1-room:not(.rich-text-wrapper),
+  .text-h1-room-scope .text-h1-room.rich-text-wrapper h1 {
+    --df-font-family: "Newsreader", "Newsreader Placeholder", serif;
+    --df-font-family-bold: "Inter", "Inter Placeholder", sans-serif;
+    --df-font-family-bold-italic: "Inter", "Inter Placeholder", sans-serif;
+    --df-font-family-italic: "Inter", "Inter Placeholder", sans-serif;
+    --df-font-open-type-features: 'blwf' on, 'cv03' on, 'cv04' on, 'cv09' on, 'cv11' on;
+    --df-font-size: 44px;
+    --df-font-style: normal;
+    --df-font-style-bold: normal;
+    --df-font-style-bold-italic: italic;
+    --df-font-style-italic: italic;
+    --df-font-variation-axes: normal;
+    --df-font-weight: 300;
+    --df-font-weight-bold: 700;
+    --df-font-weight-bold-italic: 700;
+    --df-font-weight-italic: 400;
+    --df-letter-spacing: -0.02em;
+    --df-line-height: 0.92em;
+    --df-paragraph-spacing: 0px;
+    --df-text-alignment: start;
+    --df-text-color: var(--token-1c1713-alt);
+    --df-text-decoration: none;
+    --df-text-stroke-color: initial;
+    --df-text-stroke-width: initial;
+    --df-text-transform: none;
+  }
+}

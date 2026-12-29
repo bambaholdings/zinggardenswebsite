@@ -1,0 +1,68 @@
+.break.root {
+  align-content: center;
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  gap: 0px;
+  height: 900px;
+  justify-content: flex-start;
+  padding: 0px;
+  position: relative;
+  width: 1200px;
+}
+
+.break .window {
+  align-content: center;
+  align-items: center;
+  display: flex;
+  flex: 1 0 0px;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  gap: 0px;
+  height: 1px;
+  justify-content: center;
+  overflow: var(--overflow-clip-fallback, clip);
+  padding: 0px 20px 0px 20px;
+  position: relative;
+  width: 100%;
+}
+
+.break .photo,
+.break .shade {
+  bottom: 0px;
+  flex: none;
+  left: 0px;
+  position: absolute;
+  right: 0px;
+  top: 0px;
+}
+
+.break .shade {
+  background-color: var(--token-1e160f-60);
+}
+
+.break .lines {
+  align-content: center;
+  align-items: center;
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  gap: 0px;
+  height: min-content;
+  justify-content: flex-start;
+  max-width: 720px;
+  padding: 0px;
+  position: relative;
+  width: 100%;
+}
+
+.break .line,
+.break .line2 {
+  --df-text-wrap-override: balance;
+  flex: none;
+  height: auto;
+  position: relative;
+  width: 100%;
+}

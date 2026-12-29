@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://peaceful-selfies-488894.framer.app/sitemap.xml

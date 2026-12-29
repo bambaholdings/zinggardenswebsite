@@ -1,0 +1,8 @@
+/* Base styles come from the kit (src/lib/deframer/base.css), design tokens from src/styles/tokens.ts. */
+
+/* Metric-matched fallback faces, so text doesn't shift while fonts load. */
+@font-face { font-family: "Hanken Grotesk Placeholder"; src: local("Arial"); ascent-override: 98.46%; descent-override: 29.83%; line-gap-override: 0.00%; size-adjust: 101.56% }
+@font-face { font-family: "Cormorant Garamond Placeholder"; src: local("Times New Roman"); ascent-override: 96.16%; descent-override: 29.87%; line-gap-override: 0.00%; size-adjust: 96.09% }
+@font-face { font-family: "Newsreader Placeholder"; src: local("Times New Roman"); ascent-override: 70.13%; descent-override: 25.29%; line-gap-override: 0.00%; size-adjust: 104.80% }
+@font-face { font-family: "Inter Placeholder"; src: local("Arial"); ascent-override: 89.79%; descent-override: 22.36%; line-gap-override: 0.00%; size-adjust: 107.89% }
+@font-face { font-family: "Gambetta Variable Placeholder"; src: local("Times New Roman"); ascent-override: 85.89%; descent-override: 26.78%; line-gap-override: 7.39%; size-adjust: 108.27% }

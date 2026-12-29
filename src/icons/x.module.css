@@ -1,0 +1,7 @@
+.x {
+  -webkit-mask: var(--df-icon-mask);
+  aspect-ratio: 1;
+  display: block;
+  mask: var(--df-icon-mask);
+  width: 24px;
+}
