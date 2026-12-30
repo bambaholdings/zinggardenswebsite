@@ -248,7 +248,7 @@ const Component = React.forwardRef<HTMLDivElement, Props>(function (props, ref) 
                   rendersWithMotion
                 >
                   <Button
-                    label="Book event"
+                    label="Speak with us"
                     height="100%"
                     color="var(--token-fbf5ec)"
                     layoutId="Book table button"

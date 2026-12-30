@@ -291,14 +291,14 @@ const Component = React.forwardRef<HTMLDivElement, Props>(function (props, ref) 
                   rendersWithMotion
                 >
                   <ButtonWithMenuItemtl9xi4WithMappedReactProps1v1ipky
-                    label="WhatsApp Us"
+                    label="Chat on WhatsApp"
                     height="100%"
                     id="uA9YL5LBg"
                     color="var(--token-1c1713-alt)"
                     layoutId="Book room button 2"
                     name="Book room button"
                     width="100%"
-                    link="  wa.link/bambaholdings"
+                    link="wa.link/bambaholdings"
                   />
                 </SmartComponentScopedContainer>
               </ComponentViewportProvider>
