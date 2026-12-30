@@ -126,7 +126,7 @@ const Component = React.forwardRef<HTMLDivElement, Props>(function (props, ref) 
                   >
                     <FooterGround
                       emailLink="mailto:resavations@bambaholdings.co.ke"
-                      copyright="© 2026 Zing Gardens, Bombolulu. Managed by Bamba Holdings Limited."
+                      copyright="© 2026 Zing Gardens. All rights reserved. Managed by Bamba Holdings Limited."
                       instagramLink="https://www.instagram.com/zinggardens"
                       height="100%"
                       firstLink="wa.link/bambaholdings"
