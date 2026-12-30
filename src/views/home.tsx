@@ -1080,7 +1080,7 @@ const Component = React.forwardRef<HTMLDivElement, Props>(function (props, ref) 
                     >
                       <>
                         <p className="text-body-1" dir="auto">
-                          An open-air dining lounge at Zing Gardens, set beneath the timber pergola. Staying
+                          This is an open-air dining lounge at Zing Gardens, set beneath a "pecky" cypress wood pergola. Staying
                           guests and outside visitors are welcome.
                         </p>
                       </>
@@ -1151,7 +1151,7 @@ const Component = React.forwardRef<HTMLDivElement, Props>(function (props, ref) 
                       breakpoint={baseVariant}
                       overrides={{ Phone: { y: viewportY + 3660.55 }, Tablet: { y: viewportY + 3840.55 } }}
                     >
-                      <ComponentViewportProvider height={26} y={viewportY + 4040.55}>
+                      {/* <ComponentViewportProvider height={26} y={viewportY + 4040.55}>
                         <Container className={styles.seeTheMenu} data-name="See the menu" name="See the menu">
                           <Button
                             label="See the menu"
@@ -1161,7 +1161,7 @@ const Component = React.forwardRef<HTMLDivElement, Props>(function (props, ref) 
                             width="100%"
                           />
                         </Container>
-                      </ComponentViewportProvider>
+                      </ComponentViewportProvider> */}
                     </PropertyOverrides>
                   </MotionDivWithFX>
                 </div>
@@ -1568,7 +1568,7 @@ const Component = React.forwardRef<HTMLDivElement, Props>(function (props, ref) 
                       >
                         <>
                           <p className="text-caption" dir="auto">
-                            Outdoor stone patio table under an orange umbrella amidst palm trees
+                            Outdoor patio table under an orange umbrella, for lunch in the garden
                           </p>
                         </>
                       </RichText>
@@ -1718,7 +1718,7 @@ const Component = React.forwardRef<HTMLDivElement, Props>(function (props, ref) 
                         "Outdoor blue swimming pool with shaded poolside loungers and palm trees at Zing Gardens, Mombasa",
                       )}
                       place2Hours="Open from 11 am to 9 pm"
-                      place2Line="White arches and sunlit tiles linking every wing"
+                      place2Line="White arches and smooth tiles linking every wing"
                       place2Name="Mediterranean-style courtyards"
                       place2Photo={addImageAlt(
                         {
