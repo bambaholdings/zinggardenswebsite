@@ -16,7 +16,7 @@ export const siteHead: Head = {
       content: "width=device-width",
     },
     {
-      title: "Zing Gardens Bombolulu | Residential & Garden Sanctuary by Bamba Holdings",
+      title: "Zing Gardens | Boutique Homes & Garden Sanctuary by Bamba Holdings",
     },
     {
       name: "description",
@@ -37,7 +37,7 @@ export const siteHead: Head = {
     },
     {
       property: "og:title",
-      content: "Zing Gardens Bombolulu | Residential & Garden Sanctuary by Bamba Holdings",
+      content: "Zing Gardens | Boutique Homes & Garden Sanctuary by Bamba Holdings",
     },
     {
       property: "og:description",
@@ -58,7 +58,7 @@ export const siteHead: Head = {
     },
     {
       name: "twitter:title",
-      content: "Zing Gardens Bombolulu | Residential & Garden Sanctuary by Bamba Holdings",
+      content: "Zing Gardens | Boutique Homes & Garden Sanctuary by Bamba Holdings",
     },
     {
       name: "twitter:description",

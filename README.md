@@ -1,4 +1,4 @@
-# Zing Gardens Bombolulu | Residential & Garden Sanctuary by Bamba Holdings
+# Zing Gardens | Boutique Homes & Garden Sanctuary by Bamba Holdings
 
 This is the website for Zing Gardens Apartments in Bombolulu, Mombasa.
 
