@@ -16,12 +16,12 @@ export const siteHead: Head = {
       content: "width=device-width",
     },
     {
-      title: "Zing Gardens Bombolulu | Boutique Homes, Rentals & Garden Sanctuary",
+      title: "Zing Gardens Bombolulu | Rentals & Garden Sanctuary",
     },
     {
       name: "description",
       content:
-        "Discover Zing Gardens, boutique homes for rent in Mombasa featuring serene garden views, poolside stays, free Wi-Fi, parking, and easy access to Nyali.",
+        "Discover Zing Gardens, boutique homes for rent in Mombasa featuring serene garden views, a swimming pool, parking, and easy access to Nyali.",
     },
     {
       name: "robots",
@@ -37,12 +37,12 @@ export const siteHead: Head = {
     },
     {
       property: "og:title",
-      content: "Zing Gardens Bombolulu | Boutique Homes, Rentals & Garden Sanctuary",
+      content: "Zing Gardens Bombolulu | Rentals & Garden Sanctuary",
     },
     {
       property: "og:description",
       content:
-        "Discover Zing Gardens, boutique homes for rent in Mombasa featuring serene garden views, poolside stays, free Wi-Fi, parking, and easy access to Nyali.",
+        "Discover Zing Gardens, boutique homes for rent in Mombasa featuring serene garden views, a swimming pool, parking, and easy access to Nyali.",
     },
     {
       property: "og:image",
@@ -58,12 +58,12 @@ export const siteHead: Head = {
     },
     {
       name: "twitter:title",
-      content: "Zing Gardens Bombolulu | Boutique Homes, Rentals & Garden Sanctuary",
+      content: "Zing Gardens Bombolulu | Rentals & Garden Sanctuary",
     },
     {
       name: "twitter:description",
       content:
-        "Discover Zing Gardens, boutique homes for rent in Mombasa featuring serene garden views, poolside stays, free Wi-Fi, parking, and easy access to Nyali.",
+        "Discover Zing Gardens, boutique homes for rent in Mombasa featuring serene garden views, a swimming pool, parking, and easy access to Nyali.",
     },
     {
       name: "twitter:image",
