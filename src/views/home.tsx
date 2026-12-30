@@ -1858,7 +1858,7 @@ const Component = React.forwardRef<HTMLDivElement, Props>(function (props, ref) 
                           style={{ width: "100%" }}
                           variant={matchVariant("Desktop")}
                           width="100%"
-                          link2="https://maps.google.com/?q=40.74,17.50"
+                          link2="https://maps.app.goo.gl/jEoTMG3BuQU1Ahdz6"
                         />
                       </PropertyOverrides>
                     </Container>
