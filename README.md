@@ -1,4 +1,4 @@
-# Zing Gardens Bombolulu | Timeless Homes & Garden Sanctuary by Bamba Holdings
+# Zing Gardens | Timeless Homes & Garden Sanctuary by Bamba Holdings
 
 This is the website for Zing Gardens Apartments in Bombolulu, Mombasa.
 

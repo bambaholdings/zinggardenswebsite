@@ -8,12 +8,12 @@ const head: Head = {
   meta: [
     {
       property: "og:title",
-      content: "Zing Gardens Bombolulu | Timeless Homes & Garden Sanctuary by Bamba Holdings",
+      content: "Zing Gardens | Timeless Homes & Garden Sanctuary by Bamba Holdings",
     },
     {
       property: "og:description",
       content:
-        "Serviced apartment complex in Bombolulu, Mombasa. Managed by Bamba Holdings, offering 1-bedroom apartments, a garden, a pool & secure on-site parking.",
+        "A serviced apartment complex in Bombolulu, Mombasa, developed by Bamba Holdings. Enjoy a garden, swimming pool & secure on-site parking.",
     },
     {
       property: "og:url",
@@ -33,12 +33,12 @@ const head: Head = {
     },
     {
       name: "twitter:title",
-      content: "Zing Gardens Bombolulu | Timeless Homes & Garden Sanctuary by Bamba Holdings",
+      content: "Zing Gardens | Timeless Homes & Garden Sanctuary by Bamba Holdings",
     },
     {
       name: "twitter:description",
       content:
-        "Serviced apartment complex in Bombolulu, Mombasa. Managed by Bamba Holdings, offering 1-bedroom apartments, a garden, a pool & secure on-site parking.",
+        "A serviced apartment complex in Bombolulu, Mombasa, developed by Bamba Holdings. Enjoy a garden, swimming pool & secure on-site parking.",
     },
     {
       name: "twitter:image",
