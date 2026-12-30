@@ -8,7 +8,7 @@ const head: Head = {
   meta: [
     {
       property: "og:title",
-      content: "Zing Gardens Bombolulu | Boutique Homes, Rentals & Garden Sanctuary",
+      content: "Zing Gardens Bombolulu | Residential & Garden Sanctuary by Bamba Holdings",
     },
     {
       property: "og:description",
@@ -33,7 +33,7 @@ const head: Head = {
     },
     {
       name: "twitter:title",
-      content: "Zing Gardens Bombolulu | Boutique Homes, Rentals & Garden Sanctuary",
+      content: "Zing Gardens Bombolulu | Residential & Garden Sanctuary by Bamba Holdings",
     },
     {
       name: "twitter:description",

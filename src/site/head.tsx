@@ -16,12 +16,12 @@ export const siteHead: Head = {
       content: "width=device-width",
     },
     {
-      title: "Zing Gardens Bombolulu | Rentals & Garden Sanctuary",
+      title: "Zing Gardens Bombolulu | Residential & Garden Sanctuary by Bamba Holdings",
     },
     {
       name: "description",
       content:
-        "Discover Zing Gardens, boutique homes for rent in Mombasa featuring serene garden views, a swimming pool, parking, and easy access to Nyali.",
+        "Residential & boutique event space in Bombolulu VOK, Mombasa. Managed by Bamba Holdings, offering cozy stays, a garden, pool & secure on-site parking.",
     },
     {
       name: "robots",
@@ -37,12 +37,12 @@ export const siteHead: Head = {
     },
     {
       property: "og:title",
-      content: "Zing Gardens Bombolulu | Rentals & Garden Sanctuary",
+      content: "Zing Gardens Bombolulu | Residential & Garden Sanctuary by Bamba Holdings",
     },
     {
       property: "og:description",
       content:
-        "Discover Zing Gardens, boutique homes for rent in Mombasa featuring serene garden views, a swimming pool, parking, and easy access to Nyali.",
+        "Residential & boutique event space in Bombolulu VOK, Mombasa. Managed by Bamba Holdings, offering cozy stays, a garden, pool & secure on-site parking.",
     },
     {
       property: "og:image",
@@ -58,12 +58,12 @@ export const siteHead: Head = {
     },
     {
       name: "twitter:title",
-      content: "Zing Gardens Bombolulu | Rentals & Garden Sanctuary",
+      content: "Zing Gardens Bombolulu | Residential & Garden Sanctuary by Bamba Holdings",
     },
     {
       name: "twitter:description",
       content:
-        "Discover Zing Gardens, boutique homes for rent in Mombasa featuring serene garden views, a swimming pool, parking, and easy access to Nyali.",
+        "Residential & boutique event space in Bombolulu VOK, Mombasa. Managed by Bamba Holdings, offering cozy stays, a garden, pool & secure on-site parking.",
     },
     {
       name: "twitter:image",
