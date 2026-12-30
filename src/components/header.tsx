@@ -204,7 +204,7 @@ const Component = React.forwardRef<HTMLDivElement, Props>(function (props, ref) 
             layoutDependency={layoutDependency}
             layoutId="Right"
           >
-            <ComponentViewportProvider
+            {/* <ComponentViewportProvider
               height={26}
               y={viewportY + 39}
               {...addPropertyOverrides(
@@ -232,7 +232,7 @@ const Component = React.forwardRef<HTMLDivElement, Props>(function (props, ref) 
                   {...addPropertyOverrides({ Phone: { label: "Book" } }, baseVariant, gestureVariant)}
                 />
               </SmartComponentScopedContainer>
-            </ComponentViewportProvider>
+            </ComponentViewportProvider> */}
             {isDisplayed() && (
               <ComponentViewportProvider
                 height={26}
@@ -254,7 +254,7 @@ const Component = React.forwardRef<HTMLDivElement, Props>(function (props, ref) 
                     layoutId="Book table button"
                     name="Book table button"
                     width="100%"
-                    link="  wa.link/bambaholdings"
+                    link="wa.link/bambaholdings"
                   />
                 </SmartComponentScopedContainer>
               </ComponentViewportProvider>
