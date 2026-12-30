@@ -818,7 +818,7 @@ const Component = React.forwardRef<HTMLDivElement, Props>(function (props, ref) 
                     >
                       <>
                         <p className="text-lead" dir="auto" style={{ "--df-text-alignment": "center" }}>
-                          As evening falls, the garden lamps come on, samosas reach the table, and
+                          As evening falls, the garden lamps come on, drinks reach the table, and
                           conversations linger late.
                         </p>
                       </>
