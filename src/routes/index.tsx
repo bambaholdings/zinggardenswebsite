@@ -13,7 +13,7 @@ const head: Head = {
     {
       property: "og:description",
       content:
-        "Serviced apartment complex in Bombolulu VOK, Mombasa. Managed by Bamba Holdings, offering 1-bedroom apartments, a garden, pool & secure on-site parking.",
+        "Serviced apartment complex in Bombolulu, Mombasa. Managed by Bamba Holdings, offering 1-bedroom apartments, a garden, a pool & secure on-site parking.",
     },
     {
       property: "og:url",
@@ -38,7 +38,7 @@ const head: Head = {
     {
       name: "twitter:description",
       content:
-        "Serviced apartment complex in Bombolulu VOK, Mombasa. Managed by Bamba Holdings, offering 1-bedroom apartments, a garden, pool & secure on-site parking.",
+        "Serviced apartment complex in Bombolulu, Mombasa. Managed by Bamba Holdings, offering 1-bedroom apartments, a garden, a pool & secure on-site parking.",
     },
     {
       name: "twitter:image",
