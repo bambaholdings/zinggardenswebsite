@@ -151,7 +151,7 @@ const getProps = ({
   ...props,
   email: email ?? "info@bambaholdings.co.ke",
   firstButton: firstButton ?? "WhatsApp us",
-  copyright: copyright ?? "© 2026 Zing Gardens",
+  copyright: copyright ?? "© 2026 Zing Gardens, Bombolulu. Managed by Bamba Holdings Limited.",
   name1: name1 ?? "ZING GARDENS",
   secondButton: secondButton ?? "Write to us",
   heading: heading ?? "Plan your event",
